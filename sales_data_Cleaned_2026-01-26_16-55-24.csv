@@ -1,0 +1,9 @@
+Order ID,Product,Category,Quantity,Price,Date
+1001,Laptop,Electronics,2.0,1200,2023-10-01
+1002,Mouse,Electronics,5.0,25,2023-10-02
+1003,Chair,Furniture,10.0,150,Unknown
+1004,Desk,Furniture,2.0,300,2023-10-04
+1005,Unknown,Electronics,3.0,50,2023-10-05
+1006,Monitor,Electronics,2.0,200,2023-10-06
+1007,Keyboard,Electronics,0.0,45,2023-10-07
+1008,Table,Furniture,1.0,500,2023-10-08
